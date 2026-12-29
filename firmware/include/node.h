@@ -3,6 +3,7 @@
 #include "esp_err.h"
 
 typedef struct {
+    // שישה בתים הופכים ל־12 תווים. המקום האחרון שמור לתו סיום המחרוזת.
     char text[13];
 } node_id_t;
 
